@@ -1,0 +1,16 @@
+.git
+.gitignore
+.DS_Store
+*.pyc
+__pycache__
+venv
+env
+.venv
+*.egg-info
+.pytest_cache
+.coverage
+instance/
+Dockerfile
+docker-compose.yml
+*.db
+*.sqlite
